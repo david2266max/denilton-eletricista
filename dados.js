@@ -1,7 +1,7 @@
 // ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR.
 
 const EMPRESA = {
-  nome: "Denilton J. Oliveira",
+  nome: "VIP Instalação Projetada",
   cidade: "São Paulo - Zona Norte",
   whatsapp: "5511982334485", // só números, com 55 e DDD. Exemplo de formato: 55DDDNUMERO
   email: "vipinstalacaoprojetada@gmail.com", // sem acentos nem ç
