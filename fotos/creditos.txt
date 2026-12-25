@@ -5,3 +5,9 @@ instalador.jpg  Emmanuel Ikwuegbu     https://unsplash.com/photos/_2AlIm-F6pw
 caixa.jpg       mostafa mahmoudi      https://unsplash.com/photos/47jO5Y8nsYo
 lampadas.jpg    Patrick Tomasso       https://unsplash.com/photos/1NTFSnV-KLs
 multimetro.jpg  Toolmash Expo         https://unsplash.com/photos/PkHf7BUWbtk
+quadro-fios.jpg https://unsplash.com/photos/iOLHAIaxpDA
+
+Fotos ilustrativas do Pexels (licença gratuita, uso comercial permitido: https://www.pexels.com/license/)
+
+caixinhas-laranja.jpg  https://www.pexels.com/photo/3614757/
+caixinhas-parede.jpg   https://www.pexels.com/photo/3614763/
