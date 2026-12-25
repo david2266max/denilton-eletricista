@@ -19,6 +19,8 @@ const SERVICOS = [
   "Chuveiro elétrico",
   "Ponto para ar-condicionado",
   "Carregador de carro elétrico",
+  "Infra e fiação para rede de computador",
+  "Instalação de câmeras",
   "Curto-circuito e reparos",
 ];
 

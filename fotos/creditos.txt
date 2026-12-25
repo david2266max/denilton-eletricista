@@ -9,8 +9,11 @@ quadro-fios.jpg https://unsplash.com/photos/iOLHAIaxpDA
 quadro-montado.jpg https://unsplash.com/photos/oj1zW_PNI4k
 sala-iluminada.jpg https://unsplash.com/photos/xpSYoZ3fuw0
 interruptor.jpg https://unsplash.com/photos/7HwddWCN8Kc
+rede-ponto.jpg https://unsplash.com/photos/HAWbM1VDBQI
 
 Fotos ilustrativas do Pexels (licença gratuita, uso comercial permitido: https://www.pexels.com/license/)
 
 caixinhas-laranja.jpg  https://www.pexels.com/photo/3614757/
 caixinhas-parede.jpg   https://www.pexels.com/photo/3614763/
+rede-cabos.jpg https://www.pexels.com/photo/2881232/
+camera.jpg https://www.pexels.com/photo/207574/
