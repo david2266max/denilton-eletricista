@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deniltoneletricista.netlify.app/sitemap.xml
