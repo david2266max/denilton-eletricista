@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eletricista na Zona Norte de São Paulo | Denilton J. Oliveira</title>
+<meta name="description" content="Eletricista autônomo na Zona Norte de São Paulo: projeto elétrico residencial, entrada de energia, instalações, quadros e reparos. Peça orçamento pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Denilton J. Oliveira, eletricista na Zona Norte de São Paulo">
+<meta property="og:description" content="Escolha os serviços e peça orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#17303f">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="aviso" id="aviso" hidden>Página modelo: preencha seu nome, cidade e WhatsApp no arquivo dados.js.</p>
+
+<header class="topo">
+  <a class="marca" href="#inicio" data-nome></a>
+  <nav aria-label="Principal">
+    <a href="#obras">Obras</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="inicio">
+  <section class="abertura">
+    <div class="chamada">
+      <h1>Eletricista para sua casa ou comércio</h1>
+      <p>Atendimento em <span data-cidade></span>. Ligue no quadro os serviços de que você precisa e mande o pedido pronto pelo WhatsApp.</p>
+      <a class="link" href="#obras">Ver obras em instalação e concluídas</a>
+      <img class="capa" src="fotos/fios.jpg" width="1280" height="720" alt="Mãos com luvas segurando um cabo elétrico com os fios à mostra">
+    </div>
+
+    <div class="quadro" role="group" aria-labelledby="quadro-titulo">
+      <h2 id="quadro-titulo">Do que você precisa?</h2>
+      <div class="disjuntores" id="disjuntores"></div>
+      <p class="resumo" id="resumo" aria-live="polite"></p>
+      <a class="botao" data-whats target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="obras" id="obras">
+    <div class="obras-topo">
+      <h2>Obras</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar obras">
+        <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+        <button type="button" data-filtro="instalacao" aria-pressed="false">Em instalação</button>
+        <button type="button" data-filtro="concluido" aria-pressed="false">Concluídas</button>
+      </div>
+    </div>
+    <div class="lista" id="lista" aria-live="polite"></div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div>
+      <h2>Conte o que está acontecendo</h2>
+      <p>Uma foto do local ou do quadro já ajuda a entender o serviço. Para projetos, mande também a planta, se tiver.</p>
+      <a class="botao" data-whats target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+      <p class="email">Ou por e-mail: <a id="email"></a></p>
+    </div>
+    <p class="alerta"><strong>Cheiro de queimado ou faísca?</strong> Se for seguro chegar até o quadro, desligue o disjuntor geral. Havendo fogo, saia do local e ligue 193.</p>
+  </section>
+</main>
+
+<footer><span data-nome></span>, atendimento em <span data-cidade></span></footer>
+
+<noscript>Ative o JavaScript do navegador para ver os serviços e as obras.</noscript>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

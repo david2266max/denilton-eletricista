@@ -1,0 +1,10 @@
+{
+  "name": "Eletricista: serviços e obras",
+  "short_name": "Eletricista",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e9eef0",
+  "theme_color": "#17303f",
+  "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
