@@ -13,6 +13,7 @@ const SERVICOS = [
   "Projeto de entrada de energia",
   "Instalação completa",
   "Quadro e disjuntores",
+  "Comandos elétricos",
   "Tomadas e interruptores",
   "Iluminação",
   "Chuveiro elétrico",

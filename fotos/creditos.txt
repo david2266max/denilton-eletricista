@@ -6,6 +6,9 @@ caixa.jpg       mostafa mahmoudi      https://unsplash.com/photos/47jO5Y8nsYo
 lampadas.jpg    Patrick Tomasso       https://unsplash.com/photos/1NTFSnV-KLs
 multimetro.jpg  Toolmash Expo         https://unsplash.com/photos/PkHf7BUWbtk
 quadro-fios.jpg https://unsplash.com/photos/iOLHAIaxpDA
+quadro-montado.jpg https://unsplash.com/photos/oj1zW_PNI4k
+sala-iluminada.jpg https://unsplash.com/photos/xpSYoZ3fuw0
+interruptor.jpg https://unsplash.com/photos/7HwddWCN8Kc
 
 Fotos ilustrativas do Pexels (licença gratuita, uso comercial permitido: https://www.pexels.com/license/)
 
