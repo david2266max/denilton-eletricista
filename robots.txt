@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://deniltoneletricista.netlify.app/sitemap.xml
+Sitemap: https://vipinstalacaoprojetada.netlify.app/sitemap.xml
