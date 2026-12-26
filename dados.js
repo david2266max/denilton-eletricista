@@ -11,6 +11,8 @@ const EMPRESA = {
 const SERVICOS = [
   "Projeto elétrico residencial",
   "Projeto de entrada de energia",
+  "Laudos técnicos",
+  "Vistoria",
   "Instalação completa",
   "Quadro e disjuntores",
   "Comandos elétricos",

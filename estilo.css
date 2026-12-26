@@ -162,6 +162,12 @@ footer { padding-block: 1.5rem 2.5rem; color: var(--texto2); }
 @media (min-width: 821px) and (max-height: 860px) {
   .abertura { padding-top: 1.25rem; }
   .disjuntor { min-height: 54px; padding-block: .2rem; }
+  @container (min-width: 30rem) {
+    .disjuntores { grid-template-columns: repeat(3, 1fr); }
+    .disjuntor { gap: .6rem; padding-inline: .55rem; font-size: .95rem; }
+    .disjuntor:last-child:nth-child(odd) { grid-column: auto; }
+    .disjuntor:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
+  }
 }
 /* Celular deitado: a barra e o topo não podem tomar a tela */
 @media (max-height: 480px) {
