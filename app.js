@@ -16,7 +16,20 @@ $("#aviso").hidden = Boolean(EMPRESA.whatsapp);
 $("#email").textContent = EMPRESA.email;
 
 // Quadro de serviços
-const escolhidos = new Set();
+// A escolha fica guardada até a aba ser fechada, para não se perder na ida ao WhatsApp.
+function lerEscolha() {
+  try {
+    return JSON.parse(sessionStorage.getItem("pedido")) || [];
+  } catch {
+    return [];
+  }
+}
+function guardarEscolha() {
+  try {
+    sessionStorage.setItem("pedido", JSON.stringify([...escolhidos]));
+  } catch {}
+}
+const escolhidos = new Set(lerEscolha().filter((s) => SERVICOS.includes(s)));
 
 function atualizarPedido() {
   const lista = SERVICOS.filter((s) => escolhidos.has(s));
@@ -27,6 +40,13 @@ function atualizarPedido() {
     ? `Olá! Gostaria de um orçamento para:\n${lista.map((s) => `- ${s}`).join("\n")}`
     : "Olá! Gostaria de um orçamento de serviço elétrico.";
   $("#email").href = `mailto:${EMPRESA.email}?subject=${encodeURIComponent("Pedido de orçamento")}&body=${encodeURIComponent(texto.replace(/\n/g, "\r\n"))}`;
+  // Cada serviço ligado acende um pouco mais as lâmpadas; com quatro, luz total.
+  document.documentElement.style.setProperty("--luz", Math.min(lista.length, 4) / 4);
+  $("#limpar").hidden = !lista.length;
+  $("#barra-total").textContent = lista.length
+    ? `${lista.length} ${lista.length === 1 ? "serviço" : "serviços"} no pedido`
+    : "Atendimento pelo WhatsApp";
+  $$(".disjuntor").forEach((b) => b.setAttribute("aria-pressed", String(escolhidos.has(b.textContent))));
   const numero = EMPRESA.whatsapp.replace(/\D/g, "");
   $$("[data-whats]").forEach((a) => (a.href = `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`));
 }
@@ -39,14 +59,27 @@ SERVICOS.forEach((servico) => {
   chave.setAttribute("aria-hidden", "true");
   b.append(chave, criar("span", "", servico));
   b.addEventListener("click", () => {
-    const ligado = !escolhidos.has(servico);
-    ligado ? escolhidos.add(servico) : escolhidos.delete(servico);
-    b.setAttribute("aria-pressed", String(ligado));
+    escolhidos.has(servico) ? escolhidos.delete(servico) : escolhidos.add(servico);
+    guardarEscolha();
     atualizarPedido();
   });
   $("#disjuntores").append(b);
 });
+$("#limpar").addEventListener("click", () => {
+  escolhidos.clear();
+  guardarEscolha();
+  atualizarPedido();
+  $(".disjuntor").focus({ preventScroll: true });
+});
 atualizarPedido();
+
+// No celular e no tablet, a barra de baixo some quando já há um botão do WhatsApp na tela.
+const botoesVisiveis = new Set();
+const vigia = new IntersectionObserver((itens) => {
+  itens.forEach((i) => (i.isIntersecting ? botoesVisiveis.add(i.target) : botoesVisiveis.delete(i.target)));
+  $("#barra").classList.toggle("escondida", botoesVisiveis.size > 0);
+});
+$$("main [data-whats]").forEach((a) => vigia.observe(a));
 
 // Obras
 // Os exemplos servem de modelo e não aparecem para o público.

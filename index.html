@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eletricista na Zona Norte de São Paulo | VIP Instalação Projetada</title>
 <meta name="description" content="Eletricista autônomo na Zona Norte de São Paulo: projeto elétrico residencial, entrada de energia, instalações, quadros, rede de computador, câmeras e reparos. Peça orçamento pelo WhatsApp.">
 <meta property="og:type" content="website">
@@ -25,7 +25,9 @@
   "areaServed": "Zona Norte de São Paulo, SP"
 }
 </script>
-<meta name="theme-color" content="#17303f">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#e9eef0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1b23" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,12 +38,16 @@
 <body>
 <p class="aviso" id="aviso" hidden>Página modelo: preencha seu nome, cidade e WhatsApp no arquivo dados.js.</p>
 
-<header class="topo">
-  <a class="marca" href="#inicio" data-nome></a>
-  <nav aria-label="Principal">
-    <a href="#obras">Obras</a>
-    <a href="#contato">Contato</a>
-  </nav>
+<header class="faixa">
+  <div class="topo">
+    <a class="marca" href="#inicio" data-nome></a>
+    <nav aria-label="Principal">
+      <a class="so-largo" href="#servicos">Serviços</a>
+      <a class="so-largo" href="#fotos">Fotos</a>
+      <a class="so-largo" href="#obras">Obras</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
 </header>
 
 <main id="inicio">
@@ -50,18 +56,19 @@
       <h1>Eletricista para sua casa ou comércio</h1>
       <p>Atendimento em <span data-cidade></span>. Ligue no quadro os serviços de que você precisa e mande o pedido pronto pelo WhatsApp.</p>
       <a class="link" href="#obras">Ver obras em instalação e concluídas</a>
-      <img class="capa" src="fotos/fios.jpg" width="1280" height="720" alt="Mãos com luvas segurando um cabo elétrico com os fios à mostra">
+      <img class="capa" src="fotos/lampadas.jpg" width="1280" height="720" fetchpriority="high" alt="Lâmpadas penduradas em fios, que acendem conforme você liga os serviços">
     </div>
 
-    <div class="quadro" role="group" aria-labelledby="quadro-titulo">
+    <div class="quadro" id="servicos" role="group" aria-labelledby="quadro-titulo">
       <h2 id="quadro-titulo">Do que você precisa?</h2>
       <div class="disjuntores" id="disjuntores"></div>
       <p class="resumo" id="resumo" aria-live="polite"></p>
+      <button class="limpar" id="limpar" type="button" hidden>Desligar tudo</button>
       <a class="botao" data-whats target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
     </div>
   </section>
 
-  <section class="preparo">
+  <section class="preparo" id="fotos">
     <h2>Antes do acabamento</h2>
     <p>Caixinhas, eletrodutos e fios entram na parede antes da pintura. Se a obra está no reboco, é a hora de chamar o eletricista.</p>
     <div class="preparo-fotos">
@@ -145,6 +152,11 @@
 </main>
 
 <footer><span data-nome></span>, atendimento em <span data-cidade></span></footer>
+
+<div class="barra" id="barra">
+  <span id="barra-total"></span>
+  <a class="botao" data-whats target="_blank" rel="noopener">Pedir orçamento</a>
+</div>
 
 <noscript>Ative o JavaScript do navegador para ver os serviços e as obras.</noscript>
 <script src="dados.js"></script>
