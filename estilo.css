@@ -1,7 +1,7 @@
 /* Cores tiradas da fiação: azul do neutro, verde e amarelo do terra */
 :root {
   --tinta: #17303f;
-  --texto2: #4b606c;
+  --texto2: #3a4f5b;
   --fundo: #e9eef0;
   --chapa: #fbfcfc;
   --linha: #c3ced4;
@@ -21,7 +21,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --tinta: #e6eef2;
-    --texto2: #a5b8c3;
+    --texto2: #d5e0e6;
     --fundo: #0e1b23;
     --chapa: #162a35;
     --linha: #2f4856;
@@ -54,7 +54,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .abertura { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; padding-block: clamp(1.25rem, 3vw, 2.5rem) var(--respiro); }
 .chamada { display: grid; gap: 1.4rem; justify-items: start; }
 h1 { font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.4rem); font-weight: 700; }
-.chamada p { font-size: 1.2rem; color: var(--texto2); max-width: 34ch; }
+.chamada p { font-weight: 500; font-size: 1.2rem; color: var(--texto2); max-width: 34ch; }
 .capa { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; filter: brightness(calc(.42 + .63 * var(--luz))) saturate(calc(.2 + .85 * var(--luz))); transition: filter .5s; }
 .link { font-weight: 600; text-underline-offset: 4px; }
 
@@ -74,7 +74,7 @@ h1 { font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.4rem); font-weight: 700; }
   .disjuntores { grid-template-columns: repeat(3, 1fr); }
   .disjuntor:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
 }
-.resumo { margin: 1rem 0; color: var(--texto2); min-height: 3.1em; }
+.resumo { font-weight: 500; margin: 1rem 0; color: var(--texto2); min-height: 3.1em; }
 .limpar { border: 0; background: none; padding: .6rem 0; margin: -.8rem 0 .4rem; text-decoration: underline; text-underline-offset: 4px; font-weight: 500; }
 .botao { display: inline-block; background: var(--terra); color: #fff; font-weight: 600; text-decoration: none; text-align: center; padding: .9rem 1.4rem; border-radius: 6px; }
 .botao:hover { background: #185f34; }
